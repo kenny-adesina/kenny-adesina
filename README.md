@@ -19,7 +19,7 @@
     <br>
     <li>🧠 Research Prototype & Website (10%) 🔴</li>
     <br>
-    <li>... and more!</li>
+    <li>...and more!</li>
     
   </ul>
 </p>
