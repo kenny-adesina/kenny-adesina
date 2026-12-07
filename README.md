@@ -15,7 +15,7 @@
   <ul>
     <li>⚽ <a href=https://github.com/kenny-adesina/MatchSimulator target="_blank">Match Simulator</a> in Java (40%) 🔴 </li>
     <br>
-    <li>🌍 <a href=https://github.com/kenny-adesina/commercial-revolution target="_blank">Commercial Revolution [European History]</a> in HTML, CSS & Javascript (70% - Research to be embedded into site) 🔴</li>
+    <li>🌍 <a href=https://github.com/kenny-adesina/commercial-revolution target="_blank">Commercial Revolution [European History]</a> in HTML, CSS & Javascript (80% - Research to be embedded into site) 🔴</li>
     <br>
     <li>🧠 Research Prototype & Website (10%) 🔴</li>
     <br>
