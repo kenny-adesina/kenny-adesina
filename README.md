@@ -17,7 +17,7 @@
     <br>
     <li>🌍 <a href=https://github.com/kenny-adesina/commercial-revolution target="_blank">Commercial Revolution [European History]</a> in HTML, CSS & Javascript (100%) 🟢</li>
     <br>
-    <li>🧠 Research Prototype & Website (25%) 🔴</li>
+    <li>🧠 Research Prototype & Website (26%) 🔴</li>
     <br>
     <li>...and more!</li>
   </ul>
