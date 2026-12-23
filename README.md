@@ -25,7 +25,7 @@
   <hr>
   
   <ul>
-    <li>Status: Available ✅</li>
+    <li>Status: Not Available ❌</li>
   </ul>
 </p>
 
