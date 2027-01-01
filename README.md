@@ -25,7 +25,7 @@
   <hr>
   
   <ul>
-    <li>Status: Not Available ❌</li>
+    <li>Status: Not Available ❌ <i>(Goodnight, 2026!)</i></li>
   </ul>
 </p>
 
